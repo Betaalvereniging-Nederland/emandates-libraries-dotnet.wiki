@@ -16,6 +16,8 @@ After this introductory chapter, this wiki describes the purposes of the eMandat
 Next, we go through the main phases of the integration workflow, which are the environment setup, development and testing, and provide code examples for the main functions in each of the development languages.
 
 # Other references
-Title |	Version | Issued by
+
+
+| Title |	Version | Issued by |
 eMandates Creditor Implementation Guidelines Core |	1.04 | BVN
 eMandates Creditor Implementation Guidelines B2B |	1.02 | BVN
