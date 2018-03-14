@@ -17,7 +17,5 @@ Next, we go through the main phases of the integration workflow, which are the e
 
 # Other references
 
-
-| Title |	Version | Issued by |
-eMandates Creditor Implementation Guidelines Core |	1.04 | BVN
-eMandates Creditor Implementation Guidelines B2B |	1.02 | BVN
+* eMandates Creditor Implementation Guidelines Core, v1.04, issued by BVN
+* eMandates Creditor Implementation Guidelines B2B, v1.02, issued by BVN
